@@ -1,19 +1,19 @@
 
-# 🚀 Whats Boot AI — Multi-Tenant WhatsApp Agent Platform
+#  Whats Boot AI — Multi-Tenant WhatsApp Agent Platform
 
-## 🧠 Plataforma SaaS de IA Conversacional para Automação de Delivery
+##  Plataforma SaaS de IA Conversacional para Automação de Delivery
 
 > Sistema backend escalável baseado em **LangGraph + FastAPI + Multi-Tenant Architecture**, projetado para automação de atendimento e pedidos via WhatsApp com agentes de IA orientados por estado.
 
 ---
 
-## 📌 Elevator Pitch 
+##  Elevator Pitch 
 
 Plataforma backend de alta complexidade que implementa um **agente de IA conversacional stateful** utilizando **LangGraph**, capaz de operar múltiplos estabelecimentos (multi-tenant), automatizando fluxos de atendimento e pedidos via WhatsApp com controle transacional, persistência de estado e roteamento inteligente de intenções.
 
 ---
 
-# 🧩 Visão Geral do Sistema
+#  Visão Geral do Sistema
 
 O sistema transforma mensagens do WhatsApp em **fluxos estruturados de decisão e execução**, utilizando uma arquitetura baseada em:
 
@@ -25,7 +25,7 @@ O sistema transforma mensagens do WhatsApp em **fluxos estruturados de decisão 
 
 ---
 
-# 🧠 Arquitetura de Agentes (LangGraph)
+#  Arquitetura de Agentes (LangGraph)
 
 O núcleo do sistema é um **grafo de execução de decisões (StateGraph)**.
 
@@ -42,7 +42,7 @@ O agente inicia no `router node`, que interpreta a intenção do usuário:
 * `duvida_geral` → support node
 * fallback → greeting node
 
-## 🧠 Características técnicas
+##  Características técnicas
 
 * Estado compartilhado (`AgentState`)
 * Execução determinística baseada em intenção
@@ -51,7 +51,7 @@ O agente inicia no `router node`, que interpreta a intenção do usuário:
 
 ---
 
-# 🏢 Multi-Tenant Architecture
+#  Multi-Tenant Architecture
 
 O sistema foi projetado para operar múltiplos estabelecimentos de forma isolada.
 
@@ -63,13 +63,13 @@ Cada tenant possui:
 * Configuração independente de IA
 * Controle de usuários e pedidos
 
-➡️ Arquitetura preparada para modelo SaaS escalável.
+ Arquitetura preparada para modelo SaaS escalável.
 
 ---
 
-# 📦 Módulos Principais
+#  Módulos Principais
 
-## 🧾 Core Agent System
+##  Core Agent System
 
 * `graph_builder.py` → definição do fluxo LangGraph
 * `nodes.py` → lógica de cada etapa do agente
@@ -79,7 +79,7 @@ Cada tenant possui:
 
 ---
 
-## 🏪 Domínio de Negócio (Restaurant System)
+##  Domínio de Negócio (Restaurant System)
 
 * Auth (autenticação)
 * Orders (pedidos)
@@ -90,7 +90,7 @@ Cada tenant possui:
 
 ---
 
-## 🌐 API Layer (FastAPI)
+##  API Layer (FastAPI)
 
 Endpoints organizados por domínio:
 
@@ -105,7 +105,7 @@ Endpoints organizados por domínio:
 
 ---
 
-## 🗄️ Infraestrutura
+##  Infraestrutura
 
 * PostgreSQL (persistência principal)
 * FastApi
@@ -115,7 +115,7 @@ Endpoints organizados por domínio:
 
 ---
 
-# 🔐 Segurança e Isolamento
+#  Segurança e Isolamento
 
 * Autenticação via JWT
 * Separação completa por tenant
@@ -125,7 +125,7 @@ Endpoints organizados por domínio:
 
 ---
 
-# 🧠 Diferenciais Técnicos
+#  Diferenciais Técnicos
 
 ## 1. Agentic AI real (não chatbot simples)
 
@@ -168,7 +168,7 @@ Combina:
 
 ---
 
-# 📈 Casos de Uso
+#  Casos de Uso
 
 * Automação de restaurantes
 * Atendimento via WhatsApp com IA
@@ -178,19 +178,8 @@ Combina:
 
 ---
 
-# 🧭 Roadmap Técnico
 
-* [ ] Memória semântica (RAG)
-* [ ] Painel admin completo multi-tenant
-* [ ] Observabilidade (logs + tracing)
-* [ ] Versionamento de agentes
-* [ ] Suporte multi-LLM
-* [ ] Analytics de conversação
-* [ ] Otimização de custo por token
-
----
-
-# 👨‍💻 Posicionamento Profissional
+#  Posicionamento Profissional
 
 Este projeto demonstra competências em:
 
