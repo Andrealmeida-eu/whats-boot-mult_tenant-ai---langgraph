@@ -1,5 +1,5 @@
 
-#  Whats Boot AI — Multi-Tenant WhatsApp Agent Platform
+#  Whats Bot AI — Multi-Tenant WhatsApp Agent Platform
 
 ##  Plataforma SaaS de IA Conversacional para Automação de Delivery
 
